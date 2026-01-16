@@ -11,7 +11,6 @@
 - [Awesome Cyber Security](https://github.com/ARS-972/awesome-cyber-security): Une liste de ressources et d’outils en cybersécurité.
 - [Awesome Security Hardening](https://github.com/ARS-972/awesome-security-hardening): Une collection de guides de durcissement de sécurité (hardening): bonnes pratiques, checklists, benchmarks, outils et autres ressources. C’est un travail en cours donc n'hésitez pas à contribuer.
 - [Windows 11 - Post-Install PowerShell Hardening Script](https://github.com/ARS-972/Windows11_PostInstall_Hardening): Un script PowerShell simple et efficace pour optimiser et sécuriser un poste Windows 11 après installation. 
-- [Kan](https://github.com/ARS-972/kan): Une alternative open-source à Trello. 
 
 # 
 ![](https://img.shields.io/twitter/follow/ArsMartinique?style=flat)
@@ -19,4 +18,4 @@
 ![](https://img.shields.io/badge/dependabot-active-brightgreen?&style=flat&logo=dependabot)
 ![](https://img.shields.io/github/last-commit/ars-972/.github?style=flat)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/11676/badge)](https://www.bestpractices.dev/projects/11676)
-![](https://komarev.com/ghpvc/?username=ars-972&color=grey&label=test&style=flat)
+![](https://komarev.com/ghpvc/?username=ars-972&color=grey&label=visites&style=flat)
