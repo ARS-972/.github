@@ -12,7 +12,8 @@
 - [Awesome Security Hardening](https://github.com/ARS-972/awesome-security-hardening): Une collection de guides de durcissement de sécurité (hardening): bonnes pratiques, checklists, benchmarks, outils et autres ressources. C’est un travail en cours donc n'hésitez pas à contribuer.
 - [Windows 11 - Post-Install PowerShell Hardening Script](https://github.com/ARS-972/Windows11_PostInstall_Hardening): Un script PowerShell simple et efficace pour optimiser et sécuriser un poste Windows 11 après installation.
 - [Mise en oeuvre de Pro Santé Connect (PSC) avec Microsoft Entra ID](https://github.com/microsoft/prosanteconnect/tree/main): Série de tutoriels pour illustrer comment intégrer la plateforme Pro Santé Connect (PSC) de l'Agence du Numérique en Santé (ANS) avec Microsoft Entra ID du point de vue de l'authentification multifacteur et de l'accès conditionnel.
-- [Tableur collaboratif](https://github.com/gristlabs/grist-core): Logiciel open source qui se positionne entre un tableur, une base de données et une application no-code pouvant être une solution de remplacement à Microsoft Access. 
+- [Tableur collaboratif](https://github.com/gristlabs/grist-core): Logiciel open source qui se positionne entre un tableur, une base de données et une application no-code pouvant être une solution de remplacement à Microsoft Access.
+- [OpenMRS](https://openmrs.org/) : Dossier médical électronique libre et gratuit, né à Eldoret au Kenya en 2004 pour le programme AMPATH face à une épidémie de VIH, mis en service en 2006.
 
 
 # 
